@@ -1,0 +1,4 @@
+node_modules/
+.stellar-testnet-key.json
+*.log
+.DS_Store
